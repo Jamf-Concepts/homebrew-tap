@@ -9,18 +9,18 @@ class JamfCli < Formula
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.39.0/jamf-cli-1.39.0-darwin-universal.tar.gz"
-    sha256 "cc5053bfd7b41caa3ec6524071bb95703392b0d1d9a8a1863b6a5cc528b3aafe"
+    url "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.40.0/jamf-cli-1.40.0-darwin-universal.tar.gz"
+    sha256 "fbec021502fcdadcab25c8c52975a9d82b704e08acf9228255b756ff32fb8ed5"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.39.0/jamf-cli-1.39.0-linux-amd64.tar.gz"
-    sha256 "1deb584986afb42d6eb17e6a6ff856e81d8c691e1502dcc9b2aaf8461b5de034"
+    url "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.40.0/jamf-cli-1.40.0-linux-amd64.tar.gz"
+    sha256 "54365bd94130dd243cbbcbd2a970374e0cb2408879e0b56ad2e4716bd1fd607e"
   end
 
   if OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.39.0/jamf-cli-1.39.0-linux-arm64.tar.gz"
-    sha256 "425e4fed597a0b3ba205ed9b9496b3ca7095992a92d4c2b24b94776030eea007"
+    url "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.40.0/jamf-cli-1.40.0-linux-arm64.tar.gz"
+    sha256 "0e8f74858056ea29461d03cbe3be7774962cf67080cd98f5102ba73dd668143e"
   end
 
   def install
